@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Paperhands · Afterlife</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="#98ffdc" fill-rule="evenodd" d="M9 2h6v2h3v2h2v3h1v12h-4v-2h-3v2h-4v-2H7v2H3V9h1V6h2V4h3ZM7 9v4h3V9Zm7 0v4h3V9Z"/>
+      </svg>
+      <strong>Afterlife / Paperhands</strong><span>001</span>
+    </header>
+    <article>
+      <h1>What if you held?</h1>
+      <p>Compare the SOL you received when you sold with what the same tokens would be worth today.</p>
+      <form hidden method="post">
+        <label for="wallet">Public Solana address</label>
+        <input id="wallet" type="text" required spellcheck="false" autocomplete="off" autocapitalize="none" aria-describedby="privacy" placeholder="Paste a wallet address">
+        <small id="privacy">Never paste a private key or seed phrase. Helius receives the public address. Jupiter receives token mints for pricing.</small>
+        <div class="buttons"><button id="check">Check sales</button><button id="sample" type="button">Try sample</button></div>
+      </form>
+      <p id="mode" role="status">Loading the sample…</p>
+      <section id="report" aria-label="Comparison" hidden>
+        <div class="total"><small id="summary"></small><strong id="net"></strong><span id="count"></span></div>
+        <div class="grid titles"><span>Token</span><span>Sold for</span><span>Now</span><span>Change</span></div>
+        <div id="rows"></div>
+        <p id="coverage"></p>
+      </section>
+      <details class="notes">
+        <summary>How the estimate works</summary>
+        <p>We look at up to 100 recent finalized transactions. We group matched sales into SOL by mint and compare the tokens sold with a current price in SOL.</p>
+        <p>Missing or stale prices stay out of the total. This comparison ignores later purchases, market impact and network fees. It does not measure portfolio profit.</p>
+      </details>
+      <footer><a href="https://afterlifeai.rip/paperhands" rel="noreferrer">Hosted version</a>
+        <a href="https://github.com/afterliferip/paperhands" rel="noreferrer">Source on GitHub</a></footer>
+      <noscript>Enable JavaScript to read the sample and compare sales.</noscript>
+    </article>
+  </main>
+</body>
+</html>

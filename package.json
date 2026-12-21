@@ -1,0 +1,20 @@
+{
+  "name": "afterlife-paperhands",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare recent token sales with the estimated value of holding the same tokens in SOL.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/afterliferip/paperhands.git"
+  },
+  "homepage": "https://afterlifeai.rip/paperhands"
+}
